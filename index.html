@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>E Card</h1>
+        <div class="main-container">
+            <!-- Itom 1 -->
+            <div class="itom-box">
+                <div class="img-info">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.Dz-g55rDJAAQ3IiWIybZdQHaHa?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Shoes" class="img">
+                    <div class="name-amount">
+                         <h2>Shoes</h2>
+                        <p> $ <small>99.99</small></p>
+                    </div>
+                </div>
+
+                 <!-- Increment and Decrement btn -->
+                 <div class="btn-container">
+                    <div class="btn-box">
+                        <button id="add" class="btn">-</button>
+                        <span id="show-amount">1</span>
+                        <button id="remove" class="btn">+</button>
+                        <!-- <button id="remove-box" class="remove-box">X</button> -->
+                    </div>
+
+                    <button id="remove-box" class="remove-box">X</button>
+                 </div>
+            </div>
+
+            <!-- Itom 2 -->
+            <div class="itom-box">
+                <div class="img-info">
+                    <img src="https://assets.myntassets.com/h_200,w_200,c_fill,g_auto/h_1440,q_75,w_1080/v1/assets/images/30052872/2024/6/28/787deafc-d409-404f-955c-a1cedcac23b31719548230076-boAt-Unisex-Headphones-3991719548229908-1.jpg" alt="Ear buds" class="img">
+                    <div class="name-amount">
+                        <h2> Ear Buds</h2>
+                        <p> $ <small>99.99</small></p>
+                    </div>
+                </div>
+
+                 <!-- Increment and Decrement btn -->
+                 <div class="btn-container">
+                    <div class="btn-box">
+                        <button id="add" class="btn">-</button>
+                        <span>1</span>
+                        <button id="remove" class="btn">+</button>
+                        <!-- <button id="remove-box" class="remove-box">X</button> -->
+                    </div>
+                      <button id="remove-box" class="remove-box">X</button>
+                 </div>
+            </div>
+
+            <!-- Itom 3 -->
+            <div class="itom-box">
+                <div class="img-info">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.pSUAP-K3fdnhr6Z0W27LFQHaHa?cb=thfvnextfalcon2&w=1000&h=1000&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Leptop" class="img">
+                    <div class="name-amount">
+                        <h2>iphone</h2>
+                        <p> $ <small>99.99</small></p>
+                    </div>
+                </div>
+
+                <!-- Increment and Decrement btn -->
+                 <div class="btn-container">
+                    <div class="btn-box">
+                        <button id="add" class="btn">-</button>
+                        <span>1</span>
+                        <button id="remove" class="btn">+</button>
+                        <!-- <button id="remove-box" class="remove-box">X</button> -->
+                    </div>
+                      <button id="remove-box" class="remove-box">X</button>
+                 </div>
+            </div>
+        </div>
+        <hr>
+
+        <div class="amount-cantainer">
+            <!-- <div class="amount-info">
+                <h2>Amount</h2>
+                <h2 id="itom-amount">$24586</h2>
+            </div>
+
+            <div class="discount-info">
+                <h2>Amount</h2>
+                <h2 id="discount-amount">$24586</h2>
+            </div> -->
+            <div class="show-amount">
+                <div class="amount-info amount">
+                  <h2>Itom Price</h2>
+                  <h2 id="itom-amount">0</h2>
+                </div>
+
+                <div class="discount-info  amount">
+                  <h2>Discount</h2>
+                  <h2 id="discount-amount">$10</h2>
+                </div>
+            </div>
+            <hr>
+            <div class="total amount">
+                <h2>Total</h2>
+                <h2 id="total-amount"></h2>
+            </div>
+            <button id="submit">Submit</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
